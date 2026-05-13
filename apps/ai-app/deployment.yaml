@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: ai-app
-        image: tekstacuser/ai-app:9638a56b5ff0c5244f0f76168874231bd488a141
+        image: tekstacuser/ai-app:0c058db981fb43c4aa46edc0acb7f6f11239db5d
         ports:
         - containerPort: 5000
